@@ -9,7 +9,7 @@ Requirements
 ------------
 
 * Familiarity with mainline translation tools and practices. See [WesnothTranslations](https://wiki.wesnoth.org/WesnothTranslations) on the Wesnoth.org wiki for more information.
-* You **should** be part of the mainline translation team for your language, but this is not mandatory.
+* Optimally, you **should** be part of the mainline translation team for your language, but this is not mandatory.
 * A good grasp of English as well as your target language. Text in IftU and AtS is extremely nuanced, and while the catalogues (usually) include annotations for translators where they might be essential, there are many lines that are deliberately vague in meaning.
 * A good understanding of the campaigns' plot, and ideally their gameplay as well. Especially in the second half of IftU and in AtS, there are many non-visual cues indicating the mood of a scene or a line as spoken by the characters. **Translating these campaigns before playing them at least once WILL most certainly ruin your enjoyment of the story forever** (and if you are not interested in them then you probably shouldn't be here).
 
