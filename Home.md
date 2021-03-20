@@ -27,10 +27,9 @@ Steps to Follow
 
 ***
 
-That should hopefully be all you need to know to get started. As always, you're more than welcome to ask questions in the forum threads for both campaigns or my personal Discord if you have any doubts about the process or about specific strings in the translation catalogues:
+That should hopefully be all you need to know to get started. As always, you're more than welcome to ask questions in the forum threads for both campaigns if you have any doubts about the process or about specific strings in the translation catalogues:
 
 * **IftU forum thread:** https://r.wesnoth.org/t43309
 * **AtS forum thread:** https://r.wesnoth.org/t32091
-* **Discord:** https://discord.gg/smJY9aK
 
-Have fun and thank you for your contributions! ❤️
+Have fun and thank you for your contributions! 💜
